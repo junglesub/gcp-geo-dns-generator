@@ -15,7 +15,7 @@
     "vite",
     "gcloud"
   ],
-  "homepage": "https://github.com/junglesub/gcp-geo-dns-generator#readme",
+  "homepage": "https://junglesub.github.io/gcp-geo-dns-generator",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/junglesub/gcp-geo-dns-generator.git"
